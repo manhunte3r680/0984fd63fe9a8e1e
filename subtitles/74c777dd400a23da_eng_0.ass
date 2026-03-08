@@ -1,0 +1,323 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.32,0:00:04.12,Default,,0,0,0,,AKU: Long ago, in a distant land,
+Dialogue: 0,0:00:04.48,0:00:08.80,Default,,0,0,0,,I, Aku, the shape-shifting\Nmaster of darkness,
+Dialogue: 0,0:00:09.04,0:00:12.20,Default,,0,0,0,,unleashed an unspeakable evil.
+Dialogue: 0,0:00:12.68,0:00:17.00,Default,,0,0,0,,But a foolish Samurai warrior\Nwielding a magic sword
+Dialogue: 0,0:00:17.88,0:00:20.64,Default,,0,0,0,,stepped forth to oppose me.
+Dialogue: 0,0:00:21.24,0:00:22.92,Default,,0,0,0,,(SWORD CLASHING)
+Dialogue: 0,0:00:23.53,0:00:25.53,Default,,0,0,0,,Before the final blow was struck,
+Dialogue: 0,0:00:25.60,0:00:28.12,Default,,0,0,0,,I tore open a portal in time
+Dialogue: 0,0:00:28.20,0:00:29.96,Default,,0,0,0,,and flung him into the future,
+Dialogue: 0,0:00:30.04,0:00:32.36,Default,,0,0,0,,where my evil is law.
+Dialogue: 0,0:00:32.84,0:00:36.64,Default,,0,0,0,,Now the fool seeks to return to the past
+Dialogue: 0,0:00:36.76,0:00:41.08,Default,,0,0,0,,and undo the future that is Aku.
+Dialogue: 0,0:00:42.20,0:00:43.20,Default,,0,0,0,,{\i1}J' Gotta get back{\i0}
+Dialogue: 0,0:00:43.28,0:00:44.32,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:00:44.40,0:00:45.64,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:00:45.72,0:00:46.80,Default,,0,0,0,,{\i1}J' Watch out!{\i0}
+Dialogue: 0,0:00:46.92,0:00:47.92,Default,,0,0,0,,{\i1}J' Gotta get back{\i0}
+Dialogue: 0,0:00:48.00,0:00:48.96,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:00:49.08,0:00:50.20,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:00:50.28,0:00:51.56,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, Jack{\i0}
+Dialogue: 0,0:00:51.64,0:00:52.60,Default,,0,0,0,,{\i1}J' Gotta get back{\i0}
+Dialogue: 0,0:00:52.68,0:00:53.68,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:00:53.76,0:00:54.92,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:00:55.00,0:00:56.00,Default,,0,0,0,,{\i1}J' Watch out!{\i0}
+Dialogue: 0,0:00:56.08,0:00:57.04,Default,,0,0,0,,{\i1}J' Gotta get back{\i0}
+Dialogue: 0,0:00:57.13,0:00:58.21,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:00:58.28,0:00:59.28,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:00:59.36,0:01:00.84,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, Jack{\i0}
+Dialogue: 0,0:01:00.92,0:01:01.88,Default,,0,0,0,,{\i1}J' Gotta get back{\i0}
+Dialogue: 0,0:01:01.96,0:01:03.40,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, Jack{\i0}
+Dialogue: 0,0:01:04.32,0:01:05.48,Default,,0,0,0,,{\i1}J' Watch out!{\i0}
+Dialogue: 0,0:01:05.56,0:01:06.52,Default,,0,0,0,,{\i1}J' Gotta get back{\i0}
+Dialogue: 0,0:01:06.68,0:01:07.80,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, Jack{\i0}
+Dialogue: 0,0:01:07.88,0:01:08.84,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:01:08.92,0:01:10.40,Default,,0,0,0,,{\i1}J' Watch out{\i0}
+Dialogue: 0,0:01:14.88,0:01:17.08,Default,,0,0,0,,(ULULATING)
+Dialogue: 0,0:01:17.16,0:01:18.52,Default,,0,0,0,,(INDISTINCT CHATTER)
+Dialogue: 0,0:01:19.76,0:01:20.84,Default,,0,0,0,,(HENS CLUCKING)
+Dialogue: 0,0:01:25.48,0:01:26.44,Default,,0,0,0,,(SHEEP BLEATING)
+Dialogue: 0,0:01:32.36,0:01:34.08,Default,,0,0,0,,(ROOSTER CROWING)
+Dialogue: 0,0:01:55.72,0:01:57.76,Default,,0,0,0,,(ROOSTER CROWING)
+Dialogue: 0,0:02:03.60,0:02:04.84,Default,,0,0,0,,(HENS CLUCKING)
+Dialogue: 0,0:02:04.92,0:02:06.20,Default,,0,0,0,,(SHEEP BLEATING)
+Dialogue: 0,0:02:06.36,0:02:08.92,Default,,0,0,0,,(INDISTINCT CHATTER CONTINUES)
+Dialogue: 0,0:02:26.44,0:02:28.48,Default,,0,0,0,,(WIND CHIMES TINKLING)
+Dialogue: 0,0:02:37.84,0:02:38.92,Default,,0,0,0,,Hello.
+Dialogue: 0,0:02:39.92,0:02:42.64,Default,,0,0,0,,Yes, yes, I have been expecting you.
+Dialogue: 0,0:02:43.12,0:02:44.08,Default,,0,0,0,,I have come for--
+Dialogue: 0,0:02:44.16,0:02:46.44,Default,,0,0,0,,Please, please, do not insult me.
+Dialogue: 0,0:02:46.52,0:02:48.24,Default,,0,0,0,,I know why you are here.
+Dialogue: 0,0:02:48.36,0:02:50.08,Default,,0,0,0,,-You do?\N-Of course.
+Dialogue: 0,0:02:51.00,0:02:54.32,Default,,0,0,0,,Many things in life are a mystery,\Nbut I know why you are here.
+Dialogue: 0,0:02:54.40,0:02:57.08,Default,,0,0,0,,Yes. I know like a mother knows its child.
+Dialogue: 0,0:02:57.84,0:03:00.08,Default,,0,0,0,,For example,\Nif the child came home crying,
+Dialogue: 0,0:03:00.16,0:03:01.92,Default,,0,0,0,,the mother would know why.
+Dialogue: 0,0:03:02.40,0:03:04.60,Default,,0,0,0,,That is how I know why you are here.
+Dialogue: 0,0:03:04.81,0:03:07.17,Default,,0,0,0,,Please, I am here\Nfor something very important.
+Dialogue: 0,0:03:07.28,0:03:09.28,Default,,0,0,0,,Of course.\NThis I know.
+Dialogue: 0,0:03:09.36,0:03:12.32,Default,,0,0,0,,You are here for what you cannot\Nfind anywhere else.
+Dialogue: 0,0:03:12.49,0:03:15.37,Default,,0,0,0,,You are here to fulfill\Nyour most intimate desire.
+Dialogue: 0,0:03:15.44,0:03:18.12,Default,,0,0,0,,You are here for what has been\Nwoven through time
+Dialogue: 0,0:03:18.20,0:03:19.96,Default,,0,0,0,,to guide you to your home.
+Dialogue: 0,0:03:20.04,0:03:21.80,Default,,0,0,0,,Yes! ls it here?
+Dialogue: 0,0:03:21.88,0:03:23.08,Default,,0,0,0,,Of course.
+Dialogue: 0,0:03:23.16,0:03:24.52,Default,,0,0,0,,May I present...
+Dialogue: 0,0:03:25.32,0:03:28.16,Default,,0,0,0,,The Harajian rug of King Basad.
+Dialogue: 0,0:03:28.24,0:03:29.56,Default,,0,0,0,,-What?\N-Yes.
+Dialogue: 0,0:03:29.64,0:03:30.60,Default,,0,0,0,,This I know.
+Dialogue: 0,0:03:30.68,0:03:32.08,Default,,0,0,0,,It is quite breathtaking.
+Dialogue: 0,0:03:32.16,0:03:34.24,Default,,0,0,0,,I am sorry.\NI must have the wrong place.
+Dialogue: 0,0:03:34.32,0:03:35.80,Default,,0,0,0,,I do not wish to purchase a rug.
+Dialogue: 0,0:03:35.88,0:03:36.84,Default,,0,0,0,,What?
+Dialogue: 0,0:03:36.92,0:03:38.56,Default,,0,0,0,,I was positive this was the place.
+Dialogue: 0,0:03:39.52,0:03:41.68,Default,,0,0,0,,Wait! May I see that?
+Dialogue: 0,0:03:44.04,0:03:45.04,Default,,0,0,0,,(GASPS)
+Dialogue: 0,0:03:45.13,0:03:48.13,Default,,0,0,0,,The Ancient Scroll of the Woolies.
+Dialogue: 0,0:03:48.20,0:03:51.00,Default,,0,0,0,,Yes. They said that you might be\Nable to help me.
+Dialogue: 0,0:03:51.08,0:03:54.68,Default,,0,0,0,,Of course.\NThe Woolies are old friends.
+Dialogue: 0,0:03:54.76,0:03:56.72,Default,,0,0,0,,Why did you not say so in the beginning?
+Dialogue: 0,0:03:56.80,0:03:57.76,Default,,0,0,0,,But I tried...
+Dialogue: 0,0:03:57.84,0:03:59.52,Default,,0,0,0,,No matter.\NCome, quickly.
+Dialogue: 0,0:04:00.00,0:04:01.72,Default,,0,0,0,,I sense we haven't much time.
+Dialogue: 0,0:04:03.16,0:04:04.28,Default,,0,0,0,,There.
+Dialogue: 0,0:04:05.00,0:04:07.24,Default,,0,0,0,,The light of eternity.
+Dialogue: 0,0:04:13.64,0:04:14.92,Default,,0,0,0,,Come. Sit.
+Dialogue: 0,0:04:15.16,0:04:17.20,Default,,0,0,0,,There is nothing to fear.
+Dialogue: 0,0:04:17.77,0:04:20.41,Default,,0,0,0,,(HUMMING)
+Dialogue: 0,0:04:27.24,0:04:31.16,Default,,0,0,0,,Place your hands into the light.
+Dialogue: 0,0:04:36.80,0:04:39.20,Default,,0,0,0,,(BUZZING)
+Dialogue: 0,0:04:41.72,0:04:44.92,Default,,0,0,0,,The light has accepted you.
+Dialogue: 0,0:04:45.20,0:04:48.08,Default,,0,0,0,,A vision is forming.
+Dialogue: 0,0:04:50.28,0:04:52.08,Default,,0,0,0,,A strange structure
+Dialogue: 0,0:04:52.28,0:04:53.64,Default,,0,0,0,,with a jewel inside.
+Dialogue: 0,0:04:53.76,0:04:57.80,Default,,0,0,0,,Yes. lt is what you seek.
+Dialogue: 0,0:04:57.88,0:05:01.04,Default,,0,0,0,,The jewel possesses great magic.
+Dialogue: 0,0:05:01.12,0:05:02.64,Default,,0,0,0,,-(LOUD NOISE)\N-Aah!
+Dialogue: 0,0:05:03.48,0:05:04.44,Default,,0,0,0,,What has happened?
+Dialogue: 0,0:05:04.52,0:05:06.52,Default,,0,0,0,,A warning.
+Dialogue: 0,0:05:06.73,0:05:09.37,Default,,0,0,0,,Only one of pure heart may approach
+Dialogue: 0,0:05:09.44,0:05:12.44,Default,,0,0,0,,and use the power of the jewel.
+Dialogue: 0,0:05:12.64,0:05:13.76,Default,,0,0,0,,My mission is noble.
+Dialogue: 0,0:05:13.84,0:05:14.92,Default,,0,0,0,,My heart is pure.
+Dialogue: 0,0:05:15.00,0:05:16.48,Default,,0,0,0,,I have nothing to fear.
+Dialogue: 0,0:05:16.68,0:05:19.44,Default,,0,0,0,,Yes. The truth you speak.
+Dialogue: 0,0:05:19.52,0:05:22.28,Default,,0,0,0,,Now follow the setting sun
+Dialogue: 0,0:05:22.36,0:05:24.44,Default,,0,0,0,,and the rising moon.
+Dialogue: 0,0:05:24.60,0:05:27.08,Default,,0,0,0,,They will be your guide.
+Dialogue: 0,0:05:27.16,0:05:28.32,Default,,0,0,0,,Aah!
+Dialogue: 0,0:05:28.56,0:05:30.72,Default,,0,0,0,,Something is wrong.
+Dialogue: 0,0:05:31.48,0:05:34.60,Default,,0,0,0,,It is something evil.
+Dialogue: 0,0:05:34.76,0:05:36.28,Default,,0,0,0,,I cannot make the image out.
+Dialogue: 0,0:05:39.96,0:05:40.92,Default,,0,0,0,,(GASPS)
+Dialogue: 0,0:05:43.80,0:05:46.16,Default,,0,0,0,,ELECTRONIC VOICE: Master Aku\Nwill pay us greatly
+Dialogue: 0,0:05:46.24,0:05:47.68,Default,,0,0,0,,for your destruction.
+Dialogue: 0,0:05:50.00,0:05:51.16,Default,,0,0,0,,My Sword!
+Dialogue: 0,0:06:10.76,0:06:12.00,Default,,0,0,0,,(GRUNTS)
+Dialogue: 0,0:06:32.04,0:06:33.60,Default,,0,0,0,,What are you looking at?
+Dialogue: 0,0:06:38.72,0:06:39.80,Default,,0,0,0,,(GASPS)
+Dialogue: 0,0:06:43.08,0:06:44.04,Default,,0,0,0,,What the...
+Dialogue: 0,0:06:47.80,0:06:48.76,Default,,0,0,0,,(GASPS)
+Dialogue: 0,0:06:48.92,0:06:50.32,Default,,0,0,0,,The evil.
+Dialogue: 0,0:06:50.48,0:06:51.52,Default,,0,0,0,,Yes, I know.
+Dialogue: 0,0:06:51.60,0:06:54.04,Default,,0,0,0,,No, you don't understand.
+Dialogue: 0,0:06:57.32,0:06:58.76,Default,,0,0,0,,It's about time.
+Dialogue: 0,0:06:58.84,0:07:00.44,Default,,0,0,0,,I needed my sword.
+Dialogue: 0,0:07:06.76,0:07:07.96,Default,,0,0,0,,I can see.
+Dialogue: 0,0:07:08.24,0:07:09.96,Default,,0,0,0,,Who are you, and why did you help me?
+Dialogue: 0,0:07:10.04,0:07:12.00,Default,,0,0,0,,Not the grateful kind, are you?
+Dialogue: 0,0:07:21.88,0:07:22.84,Default,,0,0,0,,This way!
+Dialogue: 0,0:07:28.04,0:07:29.20,Default,,0,0,0,,(WHISTLES)
+Dialogue: 0,0:07:29.80,0:07:30.76,Default,,0,0,0,,Hurry!
+Dialogue: 0,0:07:46.24,0:07:48.20,Default,,0,0,0,,-Do you know how to ride an uklah?\N-A what?
+Dialogue: 0,0:07:50.24,0:07:52.04,Default,,0,0,0,,IKRA: It's like a camel, but different.
+Dialogue: 0,0:07:52.12,0:07:53.76,Default,,0,0,0,,JACK: I know how to ride a camel.
+Dialogue: 0,0:07:54.64,0:07:55.60,Default,,0,0,0,,Good.
+Dialogue: 0,0:07:56.28,0:07:57.68,Default,,0,0,0,,(BLEATS AND GARGLES)
+Dialogue: 0,0:07:58.28,0:07:59.84,Default,,0,0,0,,-(METAL DINGS)\N-Uk|ahs?
+Dialogue: 0,0:08:00.00,0:08:01.48,Default,,0,0,0,,Adorable, aren't they?
+Dialogue: 0,0:08:09.40,0:08:10.36,Default,,0,0,0,,Hut, hut, hut!
+Dialogue: 0,0:08:10.84,0:08:11.80,Default,,0,0,0,,Hvah!
+Dialogue: 0,0:08:12.88,0:08:14.56,Default,,0,0,0,,No. Hut, hut, hut.
+Dialogue: 0,0:08:15.76,0:08:16.96,Default,,0,0,0,,Hut, hut, hut.
+Dialogue: 0,0:08:18.92,0:08:20.12,Default,,0,0,0,,Hut, hut, hut!
+Dialogue: 0,0:08:34.52,0:08:36.20,Default,,0,0,0,,(HOOF BEATS)
+Dialogue: 0,0:08:39.85,0:08:40.81,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:08:40.88,0:08:41.96,Default,,0,0,0,,Why did YOU help me?
+Dialogue: 0,0:08:42.16,0:08:43.20,Default,,0,0,0,,You're welcome.
+Dialogue: 0,0:08:52.44,0:08:55.72,Default,,0,0,0,,My time in this land\Nhas made me harsh and rude.
+Dialogue: 0,0:08:56.20,0:08:57.28,Default,,0,0,0,,Forgive me.
+Dialogue: 0,0:08:57.36,0:08:58.80,Default,,0,0,0,,I did not mean to insult you.
+Dialogue: 0,0:08:59.36,0:09:01.00,Default,,0,0,0,,No tears shed, Samurai.
+Dialogue: 0,0:09:01.08,0:09:02.44,Default,,0,0,0,,-Jack.\N-What?
+Dialogue: 0,0:09:02.68,0:09:03.68,Default,,0,0,0,,Samurai Jack.
+Dialogue: 0,0:09:04.24,0:09:06.48,Default,,0,0,0,,It is what the people of this land\Nhave named me.
+Dialogue: 0,0:09:06.56,0:09:08.12,Default,,0,0,0,,Okay.
+Dialogue: 0,0:09:08.48,0:09:11.08,Default,,0,0,0,,Then let us find shelter\Nfor the night, Jack.
+Dialogue: 0,0:09:11.16,0:09:12.88,Default,,0,0,0,,The night is not for riding.
+Dialogue: 0,0:09:18.80,0:09:20.20,Default,,0,0,0,,(CRUNCHING)
+Dialogue: 0,0:09:22.40,0:09:23.56,Default,,0,0,0,,(CRUNCHING)
+Dialogue: 0,0:09:29.52,0:09:30.48,Default,,0,0,0,,(SQUEAKING)
+Dialogue: 0,0:09:31.08,0:09:32.04,Default,,0,0,0,,(GASPS)
+Dialogue: 0,0:09:32.12,0:09:34.00,Default,,0,0,0,,Do not worry.\NThey're harmless.
+Dialogue: 0,0:09:34.08,0:09:35.04,Default,,0,0,0,,(SQUEAKING)
+Dialogue: 0,0:09:39.37,0:09:40.85,Default,,0,0,0,,(SQUEAKING)
+Dialogue: 0,0:09:42.00,0:09:43.64,Default,,0,0,0,,(CRUNCHING)
+Dialogue: 0,0:09:47.48,0:09:48.84,Default,,0,0,0,,(SCREECHING)
+Dialogue: 0,0:09:51.04,0:09:52.96,Default,,0,0,0,,(JACK LAUGHING)
+Dialogue: 0,0:10:03.32,0:10:05.08,Default,,0,0,0,,I am lkra.
+Dialogue: 0,0:10:06.96,0:10:09.40,Default,,0,0,0,,I came to that place not to save you,
+Dialogue: 0,0:10:09.56,0:10:11.60,Default,,0,0,0,,but to save my father.
+Dialogue: 0,0:10:16.88,0:10:19.20,Default,,0,0,0,,You see, many moons ago,
+Dialogue: 0,0:10:19.28,0:10:21.96,Default,,0,0,0,,my father, a great warrior,
+Dialogue: 0,0:10:22.40,0:10:25.76,Default,,0,0,0,,stood against our lord\Nand master Aku's tyranny.
+Dialogue: 0,0:10:25.92,0:10:28.16,Default,,0,0,0,,But Aku was too powerful.
+Dialogue: 0,0:10:28.92,0:10:30.92,Default,,0,0,0,,He made an example of my father
+Dialogue: 0,0:10:31.00,0:10:33.68,Default,,0,0,0,,and entrapped him in a ring of fire.
+Dialogue: 0,0:10:34.09,0:10:36.61,Default,,0,0,0,,He has been imprisoned for eternity
+Dialogue: 0,0:10:36.68,0:10:40.08,Default,,0,0,0,,to pay for the crime\Nthat he committed against Aku.
+Dialogue: 0,0:10:41.20,0:10:44.64,Default,,0,0,0,,Legend has it\Nthat somewhere in this desert
+Dialogue: 0,0:10:44.72,0:10:48.12,Default,,0,0,0,,lays a hidden magical jewel\Nof great power,
+Dialogue: 0,0:10:48.76,0:10:53.08,Default,,0,0,0,,a power strong enough to free my father.
+Dialogue: 0,0:10:53.48,0:10:57.56,Default,,0,0,0,,The creature at that store\Nwas the last survivor
+Dialogue: 0,0:10:57.64,0:11:00.36,Default,,0,0,0,,of an ancient race of desert dwellers.
+Dialogue: 0,0:11:00.44,0:11:03.92,Default,,0,0,0,,He, alone,\Nknew the whereabouts of the jewel.
+Dialogue: 0,0:11:04.56,0:11:07.88,Default,,0,0,0,,I have searched for him for five years.
+Dialogue: 0,0:11:08.32,0:11:10.60,Default,,0,0,0,,Now with the commotion\Nthat we have caused,
+Dialogue: 0,0:11:10.68,0:11:14.28,Default,,0,0,0,,I'm afraid it may take me\Nanother five years to find him,
+Dialogue: 0,0:11:14.92,0:11:15.96,Default,,0,0,0,,if at all.
+Dialogue: 0,0:11:18.48,0:11:21.32,Default,,0,0,0,,It is more than coincidence\Nthat our paths have crossed.
+Dialogue: 0,0:11:21.84,0:11:22.80,Default,,0,0,0,,What?
+Dialogue: 0,0:11:23.00,0:11:23.96,Default,,0,0,0,,Yes.
+Dialogue: 0,0:11:24.04,0:11:26.56,Default,,0,0,0,,Aku's treachery is my curse, also.
+Dialogue: 0,0:11:27.44,0:11:28.80,Default,,0,0,0,,But it appears that together
+Dialogue: 0,0:11:28.88,0:11:31.04,Default,,0,0,0,,we will have the power\Nto defeat the demon.
+Dialogue: 0,0:11:31.36,0:11:33.16,Default,,0,0,0,,Aku's henchmen were too late.
+Dialogue: 0,0:11:33.76,0:11:34.96,Default,,0,0,0,,The ancient desert dweller
+Dialogue: 0,0:11:35.04,0:11:37.20,Default,,0,0,0,,showed me how to find\Nthe all-powerful jewel.
+Dialogue: 0,0:11:37.28,0:11:38.28,Default,,0,0,0,,No?
+Dialogue: 0,0:11:38.60,0:11:41.00,Default,,0,0,0,,Yes. We shall quest for the jewel,
+Dialogue: 0,0:11:41.08,0:11:42.12,Default,,0,0,0,,and once we attain it,
+Dialogue: 0,0:11:42.20,0:11:44.32,Default,,0,0,0,,we will use its power to free your father
+Dialogue: 0,0:11:44.40,0:11:46.84,Default,,0,0,0,,and send me back in time to destroy Aku
+Dialogue: 0,0:11:46.92,0:11:50.52,Default,,0,0,0,,And undo the years of tyranny\Nthat he has laid upon these lands.
+Dialogue: 0,0:11:50.60,0:11:52.68,Default,,0,0,0,,Look. The rising moon.
+Dialogue: 0,0:11:53.36,0:11:54.48,Default,,0,0,0,,The path has been set.
+Dialogue: 0,0:11:54.56,0:11:55.96,Default,,0,0,0,,Our time is now.
+Dialogue: 0,0:11:56.28,0:11:57.96,Default,,0,0,0,,Where as individuals we have failed,
+Dialogue: 0,0:11:58.04,0:12:00.08,Default,,0,0,0,,together we will be victorious.
+Dialogue: 0,0:12:01.64,0:12:02.60,Default,,0,0,0,,(BLEATING)
+Dialogue: 0,0:12:04.36,0:12:05.40,Default,,0,0,0,,Hut, hut, hut.
+Dialogue: 0,0:12:05.60,0:12:06.56,Default,,0,0,0,,Hut, hut, hut.
+Dialogue: 0,0:12:16.08,0:12:18.08,Default,,0,0,0,,(WIND HOWLING)
+Dialogue: 0,0:12:49.48,0:12:50.64,Default,,0,0,0,,(GROWLING)
+Dialogue: 0,0:13:07.48,0:13:09.28,Default,,0,0,0,,(SCREAMING)
+Dialogue: 0,0:13:46.96,0:13:49.28,Default,,0,0,0,,(SCREECHING)
+Dialogue: 0,0:13:51.60,0:13:52.56,Default,,0,0,0,,(WHINES)
+Dialogue: 0,0:16:10.00,0:16:11.72,Default,,0,0,0,,-JACK: Look.\N-A mirage?
+Dialogue: 0,0:16:11.80,0:16:14.68,Default,,0,0,0,,JACK: It might be.\NBut we have traveled far.
+Dialogue: 0,0:16:14.76,0:16:16.40,Default,,0,0,0,,{\i1}|{\i0} SGHSG W8 8T8 C|OS€.
+Dialogue: 0,0:16:16.48,0:16:17.48,Default,,0,0,0,,(BIRDS CHIRPING)
+Dialogue: 0,0:16:32.08,0:16:33.20,Default,,0,0,0,,Water!
+Dialogue: 0,0:16:41.20,0:16:42.80,Default,,0,0,0,,Our quest has ended.
+Dialogue: 0,0:16:51.16,0:16:52.44,Default,,0,0,0,,The jewel.
+Dialogue: 0,0:16:52.76,0:16:55.24,Default,,0,0,0,,My time on this miserable\NAku-infested land
+Dialogue: 0,0:16:55.32,0:16:56.60,Default,,0,0,0,,will finally be over.
+Dialogue: 0,0:16:56.84,0:16:59.60,Default,,0,0,0,,Magical jewel,\Nwe have traveled through your desert.
+Dialogue: 0,0:16:59.68,0:17:02.04,Default,,0,0,0,,We have overcome\Nevery treacherous obstacle.
+Dialogue: 0,0:17:02.24,0:17:04.56,Default,,0,0,0,,We have been awed\Nby its breathtaking beauty.
+Dialogue: 0,0:17:04.72,0:17:06.60,Default,,0,0,0,,We have earned its respect.
+Dialogue: 0,0:17:06.76,0:17:09.32,Default,,0,0,0,,We now humbly request to use your power.
+Dialogue: 0,0:17:09.76,0:17:11.28,Default,,0,0,0,,Fulfill our destiny.
+Dialogue: 0,0:17:16.44,0:17:17.56,Default,,0,0,0,,IKRA: What is happening?
+Dialogue: 0,0:17:17.64,0:17:19.04,Default,,0,0,0,,The wizard spoke of this.
+Dialogue: 0,0:17:19.12,0:17:21.88,Default,,0,0,0,,Only one of pure heart\Nmay use the power of the jewel.
+Dialogue: 0,0:17:22.24,0:17:23.40,Default,,0,0,0,,It is testing us.
+Dialogue: 0,0:17:33.44,0:17:35.00,Default,,0,0,0,,(EXPLOSION)
+Dialogue: 0,0:17:35.48,0:17:36.84,Default,,0,0,0,,Something is wrong.
+Dialogue: 0,0:17:42.80,0:17:44.16,Default,,0,0,0,,We have been deceived.
+Dialogue: 0,0:17:44.24,0:17:45.20,Default,,0,0,0,,No!
+Dialogue: 0,0:17:45.28,0:17:46.52,Default,,0,0,0,,There must be some mistake.
+Dialogue: 0,0:17:46.60,0:17:47.88,Default,,0,0,0,,We are of pure heart.
+Dialogue: 0,0:17:48.56,0:17:49.92,Default,,0,0,0,,Iwill not fight.
+Dialogue: 0,0:17:59.40,0:18:00.36,Default,,0,0,0,,(GASPS)
+Dialogue: 0,0:18:08.92,0:18:10.76,Default,,0,0,0,,You posses the power of flight?
+Dialogue: 0,0:18:11.00,0:18:13.88,Default,,0,0,0,,Yes, and much more.
+Dialogue: 0,0:18:21.20,0:18:22.16,Default,,0,0,0,,What is happening?
+Dialogue: 0,0:18:29.72,0:18:30.68,Default,,0,0,0,,(CRASHING)
+Dialogue: 0,0:18:42.40,0:18:43.40,Default,,0,0,0,,The jewel!
+Dialogue: 0,0:18:43.88,0:18:45.48,Default,,0,0,0,,We have succeeded!
+Dialogue: 0,0:18:45.84,0:18:48.92,Default,,0,0,0,,At long last, my quest has come to an end.
+Dialogue: 0,0:18:49.00,0:18:51.16,Default,,0,0,0,,(JEWEL SHATTERS)
+Dialogue: 0,0:19:01.93,0:19:03.09,Default,,0,0,0,,What have you done?
+Dialogue: 0,0:19:12.08,0:19:13.36,Default,,0,0,0,,(AKU LAUGHING)
+Dialogue: 0,0:19:18.12,0:19:19.08,Default,,0,0,0,,Ikra?
+Dialogue: 0,0:19:19.16,0:19:21.16,Default,,0,0,0,,AKU: No, fool!
+Dialogue: 0,0:19:22.32,0:19:24.48,Default,,0,0,0,,It is I,
+Dialogue: 0,0:19:24.56,0:19:26.04,Default,,0,0,0,,Aku.
+Dialogue: 0,0:19:28.56,0:19:31.80,Default,,0,0,0,,Yes, Samurai, you have been betrayed.
+Dialogue: 0,0:19:31.88,0:19:35.44,Default,,0,0,0,,I and lkra are one and the same.
+Dialogue: 0,0:19:36.08,0:19:37.04,Default,,0,0,0,,No!
+Dialogue: 0,0:19:37.20,0:19:38.72,Default,,0,0,0,,Oh, yes.
+Dialogue: 0,0:19:39.12,0:19:41.48,Default,,0,0,0,,You see, I had a dream...
+Dialogue: 0,0:19:41.64,0:19:44.00,Default,,0,0,0,,No, a nightmare
+Dialogue: 0,0:19:44.28,0:19:46.44,Default,,0,0,0,,Of a jewel that had the power
+Dialogue: 0,0:19:46.52,0:19:48.80,Default,,0,0,0,,to send you back in time.
+Dialogue: 0,0:19:49.16,0:19:52.60,Default,,0,0,0,,I knew that this was no mere dream,
+Dialogue: 0,0:19:52.84,0:19:54.96,Default,,0,0,0,,but a premonition.
+Dialogue: 0,0:19:55.52,0:19:59.32,Default,,0,0,0,,I had to destroy this powerful jewel,
+Dialogue: 0,0:19:59.92,0:20:03.64,Default,,0,0,0,,but I did not know its whereabouts.
+Dialogue: 0,0:20:03.88,0:20:04.84,Default,,0,0,0,,JACK: N0!
+Dialogue: 0,0:20:04.92,0:20:08.84,Default,,0,0,0,,Yes, Samurai.\NI knew you would find it.
+Dialogue: 0,0:20:09.24,0:20:13.04,Default,,0,0,0,,"Oh, my poor father\Ntrapped in a ring of fire
+Dialogue: 0,0:20:13.12,0:20:15.72,Default,,0,0,0,,"by mean old Aku."
+Dialogue: 0,0:20:20.32,0:20:22.28,Default,,0,0,0,,Fool!
+Dialogue: 0,0:20:23.44,0:20:24.52,Default,,0,0,0,,(SCREAMS)
+Dialogue: 0,0:20:25.92,0:20:27.84,Default,,0,0,0,,Fight me, coward!
+Dialogue: 0,0:20:28.16,0:20:30.40,Default,,0,0,0,,Soon we will fight.
+Dialogue: 0,0:20:30.64,0:20:32.80,Default,,0,0,0,,But not until I find a way
+Dialogue: 0,0:20:32.88,0:20:35.40,Default,,0,0,0,,to defeat you and your sword.
+Dialogue: 0,0:20:35.72,0:20:37.44,Default,,0,0,0,,Now, how did you put it?
+Dialogue: 0,0:20:37.84,0:20:39.04,Default,,0,0,0,,Oh, yes.
+Dialogue: 0,0:20:39.28,0:20:42.28,Default,,0,0,0,,Your time on this miserable
+Dialogue: 0,0:20:42.36,0:20:46.68,Default,,0,0,0,,Aku-infested land continues.
+Dialogue: 0,0:20:47.16,0:20:48.88,Default,,0,0,0,,(LAUGHING)
+Dialogue: 0,0:20:50.96,0:20:52.16,Default,,0,0,0,,(SCREAMING)
+Dialogue: 0,0:20:59.92,0:21:02.44,Default,,0,0,0,,I will destroy you, Aku.
+Dialogue: 0,0:21:02.80,0:21:04.00,Default,,0,0,0,,I swear it.
+Dialogue: 0,0:21:05.64,0:21:06.60,Default,,0,0,0,,{\i1}J' Watch out!{\i0}
+Dialogue: 0,0:21:06.68,0:21:07.68,Default,,0,0,0,,{\i1}J' Gotta get back{\i0}
+Dialogue: 0,0:21:07.76,0:21:08.84,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:21:08.92,0:21:09.96,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:21:10.04,0:21:11.64,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, Jack{\i0}
+Dialogue: 0,0:21:15.80,0:21:16.88,Default,,0,0,0,,{\i1}J' Gotta get back{\i0}
+Dialogue: 0,0:21:16.96,0:21:17.96,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:21:18.04,0:21:19.28,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:21:19.36,0:21:20.40,Default,,0,0,0,,{\i1}J' Watch out!{\i0}
+Dialogue: 0,0:21:20.48,0:21:21.44,Default,,0,0,0,,{\i1}J' Gotta get back{\i0}
+Dialogue: 0,0:21:21.52,0:21:22.56,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:21:22.64,0:21:23.76,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:21:23.84,0:21:25.04,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, Jack{\i0}
+Dialogue: 0,0:21:25.12,0:21:26.08,Default,,0,0,0,,{\i1}J' Gotta get back{\i0}
+Dialogue: 0,0:21:26.16,0:21:27.16,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:21:27.24,0:21:28.56,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:21:28.64,0:21:29.72,Default,,0,0,0,,{\i1}J' Watch out!{\i0}
+Dialogue: 0,0:21:32.56,0:21:34.48,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, Jack{\i0}
+Dialogue: 0,0:21:37.92,0:21:38.88,Default,,0,0,0,,{\i1}J' Watch out!{\i0}
+Dialogue: 0,0:21:39.04,0:21:40.00,Default,,0,0,0,,{\i1}J' Gotta get back{\i0}
+Dialogue: 0,0:21:40.12,0:21:41.24,Default,,0,0,0,,{\i1}J' Jack, Jack, Jack, Jack{\i0}
+Dialogue: 0,0:21:41.32,0:21:42.48,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:21:42.56,0:21:44.00,Default,,0,0,0,,{\i1}J' Watch out{\i0}
